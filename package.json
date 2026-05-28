@@ -1,0 +1,10 @@
+{
+  "name": "@pakakas/gh",
+  "version": "1.0.0",
+  "description": "GitHub management tool for Pakakas ecosystem",
+  "main": "gh.ts",
+  "bin": {
+    "gh": "gh.ts"
+  },
+  "license": "ISC"
+}
